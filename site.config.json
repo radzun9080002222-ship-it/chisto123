@@ -1,0 +1,26 @@
+{
+  "city": "Новороссийск",
+  "cityForms": {
+    "name": "Новороссийск",
+    "prepositional": "Новороссийске",
+    "genitive": "Новороссийска"
+  },
+  "region": "Краснодарский край",
+  "domain": "chisto123.ru",
+  "pricingGroup": "ordinary",
+  "rates": [
+    150,
+    230,
+    370,
+    450,
+    280,
+    410,
+    500
+  ],
+  "minimumVisit": 6000,
+  "metrikaId": 114964874,
+  "webmasterVerification": "a4d478e7e74a8fdd",
+  "heroPath": "images/hero-chisto123.webp",
+  "ogPath": "images/og-chisto123.jpg",
+  "heroLandmark": "Набережная Адмирала Серебрякова и Цемесская бухта"
+}
